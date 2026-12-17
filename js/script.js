@@ -23,7 +23,7 @@ mainNav.querySelectorAll('a').forEach((link) => {
 const GA_ID = 'G-7399NWEJK5';
 const mapEmbed = document.getElementById('map-embed');
 const mapConsentAccept = document.getElementById('map-consent-accept');
-const MAP_SRC = 'https://www.google.com/maps?q=Via+San+Giovanni+Bosco+41+93017+San+Cataldo+CL&output=embed';
+const MAP_SRC = 'https://www.google.com/maps?q=Via+Babbaurra+34+93017+San+Cataldo+CL&output=embed';
 
 function ensureCookieBanner() {
   let banner = document.getElementById('cookie-banner');
@@ -53,7 +53,7 @@ function loadMap() {
   iframe.style.border = '0';
   iframe.loading = 'lazy';
   iframe.referrerPolicy = 'no-referrer-when-downgrade';
-  iframe.title = 'Mappa: Via San Giovanni Bosco, 41 – San Cataldo (CL)';
+  iframe.title = 'Mappa: Via Babbaurra, 34 – San Cataldo (CL)';
   mapEmbed.innerHTML = '';
   mapEmbed.appendChild(iframe);
 }
